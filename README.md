@@ -1,5 +1,5 @@
 # YOPO-MINCO
-We adopt [MINCO](https://github.com/ZJU-FAST-Lab/GCOPTER) as YOPO's trajectory representation, using the intermediate waypoint as a homotopy anchor to cover distinct detour topologies, adding several barrier-form costs to ensure feasibility, and predicting safe flight corridors. This enables richer trajectory expression and mitigates suboptimal local minima from competing costs.
+We adopt [MINCO](https://github.com/ZJU-FAST-Lab/GCOPTER) as YOPO's trajectory representation, using the intermediate waypoint as a homotopy anchor to cover distinct detour topologies, adding several barrier-form costs to ensure feasibility, and predicting safe flight corridors. This enables richer trajectory expression and mitigates suboptimal local minima from competing costs. For more details, see our [technical report](https://arxiv.org/abs/2608.15741).
 
 - Comparison:
 <p align="center">
